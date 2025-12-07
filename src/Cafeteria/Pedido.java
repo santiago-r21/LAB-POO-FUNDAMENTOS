@@ -9,7 +9,11 @@ public class Pedido {
     public Pedido() {
     }
 
+<<<<<<< HEAD
     public Pedido(int id, Producto producto, int cantComprada) {
+=======
+    public Pedido(int id, Producto producto, int cantComprada, boolean entrega) {
+>>>>>>> 85b66818ea070ed68c271b852e7cd2e443244ccf
         this.id = id;
         this.producto = producto;
         this.cantComprada = cantComprada;
@@ -26,6 +30,7 @@ public class Pedido {
     }
     }
 
+<<<<<<< HEAD
     public  int total(Producto producto, int cantComprada) {
         int Total= this.producto.precio*cantComprada;
         System.out.println("El total de su compra fue: "+Total+" Compra: "+ this.producto +" : "+cantComprada);
@@ -33,6 +38,14 @@ public class Pedido {
     }
 
 
+=======
+    public  int total(Producto producto,int cantComprada) {
+        int Total= producto.precio*cantComprada;
+        System.out.println("El total de su compra fue: "+Total+" Compra: "+producto+" : "+cantComprada);
+        return Total;
+    }
+
+>>>>>>> 85b66818ea070ed68c271b852e7cd2e443244ccf
     public void DetallesPedidos() {
         System.out.println("----------Detalles Del Pedido------------");
         System.out.println("-----------------------------------------");
